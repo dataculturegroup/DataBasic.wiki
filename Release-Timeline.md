@@ -42,7 +42,8 @@ Video: 8h
 **September 15**  
 * Workshop to test Connect The Dots  
 * filming of interviews and b-roll footage  
-**September 16**  
+
+**September 16**      
 * Activity guide editing and changes made before committing to copy  
 * Finalize video script and send to translators  
 * footage dump and binning  
