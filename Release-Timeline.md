@@ -1,53 +1,64 @@
 # Connect the Dots Release Timeline
 
 ## Week 1 
-Dev: 10h
-Design: 10h
-PM: 6h
+Dev: 10h  
+Design: 10h  
+PM: 6h    
+
 **August 30**
-* reset timelines 
-*
+* reset timelines
+   
 **September 2**
 * Finish implementation of Connect the Dots tool ready for QA
 * Finish implementation of homepage re-design ready for QA
+* Re-book video equipment for workshop 
 
 ## Week 2
-Dev: 0
-QA: 10h
-Design: ?
-PM: 5h
-PI: 5h
+Dev: 0  
+QA: 10h  
+Design: ?  
+PM: 5h  
+PI: 5h  
+
 **September 6-7**
 * QA on Tool/Homepage
 * QA on language integration 
+* 
+
 **September 8-9**
-* Product overview and feature prioritizing for final dev week
+* Product overview and fix prioritizing based on QA (5h max)
 
 ## Week 3
-Dev: 0
-QA: 10h
-Design: ?
-PM: 15h
+Dev: ~5h  
+QA: 10h  
+Design: ?  
+PM: 15h  
+Video: 8h  
+* Dev does initial bug and feature fixes before workshop
 **September 15**
 * Workshop to test Connect The Dots 
 * filming of interviews and b-roll footage 
 **September 16**
-* Product overview and feature prioritizing for final dev week
-* Activity editing and changes made before committing to copy 
+* Activity guide editing and changes made before committing to copy 
+* Finalize video script and send to translators
 * footage dump and binning 
+* Product overview and fix/feature prioritizing based on workshop feedback (5h max)
 
 ## Week 4 
-* Dev pushes through changes and fixes based on QA/prioritizing (10 hours) 
+* Dev pushes through changes and fixes based on QA/prioritizing (5 hours)
 * Connect the dots scripted video portion shooting 
 **September 22**
-* Final push for Dev work/end of contract 
+* Last day of Stephen on project 
+* Complete Portuguese and Spanish translations of video script
+* Complete Portuguese and Spanish translations of Activity Guide content
 
 ## Week 5
-**September 30**
 
-Week 6 
-**October 7 **
-* 
+## Week 6 
+* final edits and after effects work on video, uploaded to vimeo. 
+* Integrate Portuguese and Spanish translations of captions into vimeo
+* Integrate Portuguese and Spanish translations of Activity Guide content into indesign
 
 ## Week 7 
 **October 14**
+Release Launch 
