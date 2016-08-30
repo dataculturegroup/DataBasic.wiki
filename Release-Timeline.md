@@ -28,7 +28,7 @@ PI: 5h
 **September 8-9**  
 * Product overview and fix prioritizing based on QA (5h max)  
 * Homepage+connect the dots copy Doc finished  
-* Homepage+connect the dots copy Doc + PO file sent to translators  
+
 
 ## Week 3
 Dev: ~5h  
@@ -38,6 +38,8 @@ PM: 15h
 Video: 8h  
 * Dev does initial bug and feature fixes before workshop
 * Book video equipment/date for lab video shooting 
+* Homepage+connect the dots copy integrated site to generate PO file
+* Homepage+connect the dots copy Doc + PO file sent to translators  
 
 **September 15**  
 * Workshop to test Connect The Dots  
